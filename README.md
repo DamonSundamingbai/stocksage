@@ -5,8 +5,8 @@
 **The A-Share Analysis Agent That Refuses to Hallucinate.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![GitHub stars](https://img.shields.io/github/stars/DamonSundamingbai/gushen-agent?style=social)](https://github.com/DamonSundamingbai/gushen-agent/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/DamonSundamingbai/gushen-agent?style=social)](https://github.com/DamonSundamingbai/gushen-agent/network/members)
+[![GitHub stars](https://img.shields.io/github/stars/DamonSundamingbai/stocksage?style=social)](https://github.com/DamonSundamingbai/stocksage/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/DamonSundamingbai/stocksage?style=social)](https://github.com/DamonSundamingbai/stocksage/network/members)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![Qoder](https://img.shields.io/badge/runtime-Qoder_Desktop-8A2BE2)](https://qoder.ai)
 [![akshare](https://img.shields.io/badge/data-akshare-orange)](https://github.com/akfamily/akshare)
@@ -42,9 +42,9 @@
 ### Quick Start
 
 ```bash
-git clone https://github.com/DamonSundamingbai/gushen-agent.git ~/gushen
-bash ~/gushen/tools/setup_data_env.sh          # needs Python 3.10–3.12
-cp ~/gushen/股神.md ~/.qoder-cn/agents/股神.md   # register agent
+git clone https://github.com/DamonSundamingbai/stocksage.git ~/stocksage
+bash ~/stocksage/tools/setup_data_env.sh          # needs Python 3.10–3.12
+cp ~/stocksage/股神.md ~/.qoder-cn/agents/股神.md   # register agent
 ```
 
 Restart Qoder → invoke "股神" in any conversation. Done.
@@ -79,18 +79,18 @@ Restart Qoder → invoke "股神" in any conversation. Done.
 
 ```bash
 # 1. Clone
-git clone https://github.com/DamonSundamingbai/gushen-agent.git ~/gushen
+git clone https://github.com/DamonSundamingbai/stocksage.git ~/stocksage
 
 # 2. 建数据环境（需 Python 3.10~3.12）
-bash ~/gushen/tools/setup_data_env.sh
+bash ~/stocksage/tools/setup_data_env.sh
 
 # 3. 注册 Agent（Qoder 用户级）
-cp ~/gushen/股神.md ~/.qoder-cn/agents/股神.md
+cp ~/stocksage/股神.md ~/.qoder-cn/agents/股神.md
 ```
 
 重启 Qoder，在对话中即可调用「股神」智能体。
 
-> **路径配置**：agent 定义中 `<GUSHEN_HOME>` 默认为 `~/gushen`。clone 到其他位置时，打开 `~/.qoder-cn/agents/股神.md` 全局替换路径即可。
+> **路径配置**：agent 定义中 `<STOCKSAGE_HOME>` 默认为 `~/stocksage`。clone 到其他位置时，打开 `~/.qoder-cn/agents/股神.md` 全局替换路径即可。
 
 **依赖**：macOS / Linux（Windows 需 WSL）· Python 3.10–3.12 · [Qoder Desktop](https://qoder.ai) · akshare + pandas（自动安装）
 
@@ -123,7 +123,7 @@ cp ~/gushen/股神.md ~/.qoder-cn/agents/股神.md
 ## 数据层 Data Layer
 
 ```bash
-~/gushen/tools/.venv/bin/python ~/gushen/tools/gushen_data.py <command> [args]
+~/stocksage/tools/.venv/bin/python ~/stocksage/tools/stocksage_data.py <command> [args]
 ```
 
 | 命令 Command | 作用 Description |
@@ -143,11 +143,11 @@ cp ~/gushen/股神.md ~/.qoder-cn/agents/股神.md
 ## 目录结构 Structure
 
 ```
-gushen-agent/
+stocksage/
 ├── 股神.md              Agent definition → copy to ~/.qoder-cn/agents/
 ├── AGENTS.md            Workspace session rules
 ├── tools/
-│   ├── gushen_data.py   Data layer (akshare + Tencent fallback)
+│   ├── stocksage_data.py   Data layer (akshare + Tencent fallback)
 │   └── setup_data_env.sh One-click venv setup
 ├── memory/              Cross-session memory (auto-created at runtime)
 └── 台账/                Recommendation ledger + trigger monitor (auto-created)
@@ -157,7 +157,7 @@ gushen-agent/
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=DamonSundamingbai/gushen-agent&type=Date)](https://star-history.com/#DamonSundamingbai/gushen-agent&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=DamonSundamingbai/stocksage&type=Date)](https://star-history.com/#DamonSundamingbai/stocksage&Date)
 
 ---
 

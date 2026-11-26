@@ -11,4 +11,4 @@ echo "用 $PY 建 venv: $VENV"
 "$VENV/bin/pip" install --upgrade pip -q
 "$VENV/bin/pip" install akshare pandas
 "$VENV/bin/python" -c "import akshare; print('akshare', akshare.__version__)"
-echo "完成。测试: $VENV/bin/python $TOOLS_DIR/gushen_data.py quote 600519"
+echo "完成。测试: $VENV/bin/python $TOOLS_DIR/stocksage_data.py quote 600519"

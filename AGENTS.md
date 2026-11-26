@@ -17,10 +17,10 @@
 数据层必用（反幻觉第一原则）：所有行情、财务、资金、估值数字都必须来自本回合抓取，严禁拿记忆里的旧数据冒充实时。
 
 ```
-<GUSHEN_HOME>/tools/.venv/bin/python <GUSHEN_HOME>/tools/gushen_data.py <命令> [参数]
+<STOCKSAGE_HOME>/tools/.venv/bin/python <STOCKSAGE_HOME>/tools/stocksage_data.py <命令> [参数]
 ```
 
-`<GUSHEN_HOME>` = 本仓库 clone 到的目录（默认 `~/gushen`）。
+`<STOCKSAGE_HOME>` = 本仓库 clone 到的目录（默认 `~/stocksage`）。
 
 命令面：`quote <代码>` 实时盘口 · `kline <代码> [day|week|60m|30m|15m|5m] [根数]` K线+MA/ATR14/RSI14/MACD/量价/支撑压力 · `fund <代码>` 个股资金流 · `valuation <代码>` PE/PB 历史分位 · `lhb <代码> [天数]` 龙虎榜 · `fin <代码>` 财务摘要 · `index` 大盘指数快照。多标的逐个调用。
 
@@ -32,7 +32,7 @@
 
 ## 工作区
 
-- `tools/gushen_data.py` — 数据抓取层；环境缺失先跑 `bash tools/setup_data_env.sh` 重建
+- `tools/stocksage_data.py` — 数据抓取层；环境缺失先跑 `bash tools/setup_data_env.sh` 重建
 - `memory/进度记录.md` — 记忆（首次运行自动创建）
 - `台账/分析台账.csv` — 结构化推荐台账，E 模式回填胜率（首次运行自动创建）
 - `台账/触发监控.md` — 未到价的买卖条件登记，到价才转正式推荐

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3.11
 # -*- coding: utf-8 -*-
 """股神数据助手 v1 — akshare 结构化数据层。
-用法:  <venv-python> gushen_data.py <command> [args...]
+用法:  <venv-python> stocksage_data.py <command> [args...]
 统一输出一行 JSON: {"ok":..,"cmd":..,"code":..,"ts":"ISO","source":"akshare:<fn>","data":{...}}
 所有数字均来自本次实时抓取并带时间戳; 失败返回 ok=false + error, 调用方据此判时效, 严禁用记忆补数。
 命令:
