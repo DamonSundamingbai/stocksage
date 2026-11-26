@@ -1,0 +1,23 @@
+# 运行时个人数据（绝不提交）
+memory/
+台账/
+*.log
+*.csv
+
+# Python
+tools/.venv*/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+._*
+
+# 备份与归档
+_backup*
+_archive/
+
+# 编辑器
+.idea/
+.vscode/
+*.swp
