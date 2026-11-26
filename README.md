@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🏆 股神 GuShen
+# 🏆 股神 StockSage
 
 **The A-Share Analysis Agent That Refuses to Hallucinate.**
 
@@ -19,11 +19,11 @@
 
 ## English
 
-**GuShen** is a fully local, zero-API-key stock analysis agent for [Qoder Desktop](https://qoder.ai). It pulls real-time A-share data via [akshare](https://github.com/akfamily/akshare) (Eastmoney / Tencent / Baidu public endpoints) and delivers structured, quantified conclusions — never vibes.
+**StockSage** is a fully local, zero-API-key stock analysis agent for [Qoder Desktop](https://qoder.ai). It pulls real-time A-share data via [akshare](https://github.com/akfamily/akshare) (Eastmoney / Tencent / Baidu public endpoints) and delivers structured, quantified conclusions — never vibes.
 
-### Why GuShen?
+### Why StockSage?
 
-| Problem | GuShen's Answer |
+| Problem | StockSage's Answer |
 |---------|----------------|
 | LLMs hallucinate prices | **Anti-hallucination gate**: every number must come from a live fetch this turn, with timestamp + source |
 | "Buy the dip!" on broken stocks | **6-point risk gate**: fails any → no buy recommendation, period |
